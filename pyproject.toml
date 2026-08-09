@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rip-mvd"
+version = "0.1.0"
+description = "Reasoning Invariance Preserving multimodal violence detection"
+requires-python = ">=3.10"
+dependencies = ["numpy", "PyYAML", "scikit-learn", "tqdm"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
